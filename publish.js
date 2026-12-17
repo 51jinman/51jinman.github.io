@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'jtquckswpdb.cc', 
+	'txkmogkqpso.cc', 
 ];                                                                                                                  
 
 var JumpPage="https://51jinman.com";
